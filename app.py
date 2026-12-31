@@ -72,8 +72,14 @@ def t8():
     # TICKET-8: implemented, returns done
     return jsonify(ticket=8, status="done")
 
+# ---- health area ----
+@app.route("/health")
+def health():
+    return jsonify(status="ok")
+
 #
 #
+
 
 if __name__ == "__main__":
     app.run()
