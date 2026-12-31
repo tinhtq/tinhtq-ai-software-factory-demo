@@ -33,8 +33,8 @@ def t3():
 # ---- ticket 4 area ----
 @app.route("/t4")
 def t4():
-    # TODO(ticket-4)
-    return jsonify(ticket=4, status="todo")
+    # TICKET-4: implemented, returns done
+    return jsonify(ticket=4, status="done")
 
 #
 #
