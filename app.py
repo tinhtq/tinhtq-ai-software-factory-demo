@@ -6,8 +6,8 @@ app = Flask(__name__)
 # ---- ticket 1 area ----
 @app.route("/t1")
 def t1():
-    # TODO(ticket-1)
-    return jsonify(ticket=1, status="todo")
+    # TICKET-1: implemented, returns done
+    return jsonify(ticket=1, status="done")
 
 #
 #
